@@ -55,12 +55,6 @@ Maintaining the module isn't easy, so please consider giving me a donation if yo
 
 ## ⭐Star
 
-<a href="https://www.star-history.com/?repos=NKR00711%2FxVIPHook%2CXposed-Modules-Repo%2Fio.github.nkr00711.xviphook&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NKR00711/xVIPHook,Xposed-Modules-Repo/io.github.nkr00711.xviphook&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=NKR00711/xVIPHook,Xposed-Modules-Repo/io.github.nkr00711.xviphook&type=date&legend=top-left" />
-   <img alt="Star history for xVIPHook and its Xposed Modules Repo listing" src="https://api.star-history.com/chart?repos=NKR00711/xVIPHook,Xposed-Modules-Repo/io.github.nkr00711.xviphook&type=date&legend=top-left" />
- </picture>
-</a>
+[![Star History Chart](https://api.star-history.com/chart?repos=NKR00711/xVIPHook%2CXposed-Modules-Repo/io.github.nkr00711.xviphook&type=date&legend=top-left)](https://www.star-history.com/?repos=NKR00711%2FxVIPHook%2CXposed-Modules-Repo%2Fio.github.nkr00711.xviphook&type=date&legend=top-left)
 
 ## 
