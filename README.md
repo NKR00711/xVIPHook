@@ -31,7 +31,7 @@ You can Join the Private Group to discuss about what does module support/do [TGB
 
 Click [here](https://github.com/Xposed-Modules-Repo/io.github.nkr00711.xviphook/releases) to download the **latest version**.
 
-Use an Xposed API 102 runtime. For patched APKs, use [JingMatrix LSPatch v1.0 or newer](https://github.com/JingMatrix/LSPatch).
+Use an Xposed API 102 runtime. For Non Root, use [JingMatrix LSPatch](https://github.com/JingMatrix/LSPatch).
 
 > Note: Some software may require login to access member features.
 
